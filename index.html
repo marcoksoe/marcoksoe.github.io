@@ -1,0 +1,162 @@
+<title>Marco Soe — Dynamics 365 & Power Platform</title>
+<style>
+  :root{
+    --ink:#14151A; --card:#1C1E25; --text:#EDEAE3; --muted:#9B968A;
+    --brass:#C6A45C; --hair:rgba(198,164,92,.28); --hair-soft:rgba(237,234,227,.12);
+  }
+  html{background:var(--ink);}
+  body{
+    margin:0; background:var(--ink); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 28px;}
+  .mono{font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace;}
+  .eyebrow{
+    font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace;
+    font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--brass);
+  }
+  a{color:var(--brass); text-decoration:none;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--brass); outline-offset:3px;}
+
+  header.hero{padding:96px 0 64px; border-bottom:1px solid var(--hair);}
+  .hero h1{
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    font-weight:500; font-size:clamp(40px,6.5vw,64px); line-height:1.08;
+    margin:20px 0 0; text-wrap:balance; letter-spacing:-.01em;
+  }
+  .hero .sub{max-width:60ch; color:var(--muted); margin:26px 0 0; font-size:18px;}
+  .hero .sub strong{color:var(--text); font-weight:600;}
+  .cta-row{display:flex; gap:14px; flex-wrap:wrap; margin-top:36px; align-items:center;}
+  .btn{
+    display:inline-block; padding:13px 26px; border:1px solid var(--brass);
+    color:var(--brass); font-size:15px; letter-spacing:.02em; transition:background .18s,color .18s;
+  }
+  .btn.primary{background:var(--brass); color:var(--ink); font-weight:600;}
+  .btn.primary:hover{background:#D6B876;}
+  .btn:not(.primary):hover{background:rgba(198,164,92,.12);}
+  .avail{font-size:13px; color:var(--muted);}
+  .avail::before{content:""; display:inline-block; width:7px; height:7px; border-radius:50%;
+    background:var(--brass); margin-right:8px; vertical-align:1px;}
+
+  section{padding:64px 0; border-bottom:1px solid var(--hair-soft);}
+  section h2{
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    font-weight:500; font-size:30px; margin:14px 0 8px; letter-spacing:-.01em;
+  }
+  .lede{color:var(--muted); max-width:62ch; margin:0 0 8px;}
+
+  .metrics{display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:1px;
+    background:var(--hair-soft); border:1px solid var(--hair-soft); margin-top:36px;}
+  .metric{background:var(--ink); padding:26px 22px;}
+  .metric .num{
+    font-family:"SF Mono",ui-monospace,Menlo,monospace; font-variant-numeric:tabular-nums;
+    font-size:clamp(30px,4vw,42px); color:var(--brass); line-height:1;
+  }
+  .metric .cap{font-size:13.5px; color:var(--muted); margin-top:10px; line-height:1.45;}
+
+  .packs{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:22px; margin-top:36px;}
+  .pack{background:var(--card); border:1px solid var(--hair); padding:30px 28px;
+    display:flex; flex-direction:column; gap:14px;}
+  .pack h3{
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    font-weight:500; font-size:23px; margin:0;}
+  .price{font-family:"SF Mono",ui-monospace,Menlo,monospace; color:var(--brass); font-size:15px;}
+  .pack ul{margin:0; padding-left:18px; color:var(--muted); font-size:15.5px; display:grid; gap:7px;}
+  .pack .fit{font-size:13.5px; color:var(--muted); border-top:1px solid var(--hair-soft); padding-top:14px; margin-top:auto;}
+  .pack .fit b{color:var(--text); font-weight:600;}
+  .hourly{margin-top:22px; font-size:15px; color:var(--muted);}
+
+  .how{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:30px; margin-top:34px;}
+  .how h3{font-size:15.5px; margin:0 0 8px; font-weight:600;}
+  .how p{margin:0; font-size:15px; color:var(--muted);}
+
+  .about p{max-width:64ch; color:var(--text);}
+  .about .quiet{color:var(--muted); font-size:15px;}
+
+  footer{padding:64px 0 88px;}
+  footer .big{
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    font-size:clamp(26px,4vw,36px); margin:14px 0 26px; font-weight:500;}
+  footer .fine{color:var(--muted); font-size:13px; margin-top:44px;}
+  @media (prefers-reduced-motion:reduce){ .btn{transition:none;} }
+</style>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">Marco Soe · Dynamics 365 CE · Power Platform</div>
+    <h1>Your CRM has a list of things nobody has time to fix.<br>I'm the time.</h1>
+    <p class="sub">Senior Dynamics 365 architect — six years across enterprise implementations, currently sole architect for a multi-entity US transportation &amp; logistics group. I take <strong>small, fixed-scope engagements</strong> and ship them in days: broken refreshes, failing flows, stuck portals, reports nobody trusts.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="mailto:marcosoe@me.com?subject=Dynamics%20help">Email me the problem</a>
+      <a class="btn" href="#packages">See fixed-price packages</a>
+      <span class="avail">Taking 2 engagements for August</span>
+    </div>
+  </header>
+
+  <section aria-label="Track record">
+    <div class="eyebrow">Recent work, by the numbers</div>
+    <div class="metrics">
+      <div class="metric"><div class="num">6+ yrs</div><div class="cap">Dynamics 365 CE — specialist to solution architect, three industries</div></div>
+      <div class="metric"><div class="num">2,300+</div><div class="cap">accounts (and 4,400+ contracts) kept in sync after repairing cross-system integrations others had abandoned</div></div>
+      <div class="metric"><div class="num">60 → 0 min</div><div class="cap">nightly Power BI refresh loop replaced with incremental refresh architecture</div></div>
+      <div class="metric"><div class="num">20+ seats</div><div class="cap">idle enterprise licenses surfaced by a usage audit — five figures a year reclaimed</div></div>
+    </div>
+  </section>
+
+  <section id="packages" aria-label="Packages">
+    <div class="eyebrow">Fixed price · fixed scope · one week</div>
+    <h2>Two ways to start small</h2>
+    <p class="lede">Both are designed to be a low-risk first engagement: clear deliverable, one-week turnaround, written documentation of everything touched.</p>
+    <div class="packs">
+      <div class="pack">
+        <h3>Power BI Rescue</h3>
+        <div class="price">$1,500 flat · 5 business days</div>
+        <ul>
+          <li>Refresh failures diagnosed and fixed</li>
+          <li>Incremental refresh configured properly</li>
+          <li>Model health pass — junk tables, unused columns, gateway setup</li>
+          <li>Written fix log + 30-minute handoff call</li>
+        </ul>
+        <div class="fit"><b>For:</b> reports that are slow, stale, or quietly broken since the person who built them left.</div>
+      </div>
+      <div class="pack">
+        <h3>Dynamics Health Audit</h3>
+        <div class="price">$2,000 flat · 5 business days</div>
+        <ul>
+          <li>Security roles &amp; licensing waste review</li>
+          <li>Flow-failure and plugin-trace analysis</li>
+          <li>Storage &amp; performance pass</li>
+          <li>Top-10 fix list, prioritized, with effort estimates</li>
+        </ul>
+        <div class="fit"><b>For:</b> orgs that inherited a Dynamics instance and want a senior read on what's actually wrong.</div>
+      </div>
+    </div>
+    <p class="hourly">Beyond packages: overflow delivery for Microsoft partners and direct clients at <span class="mono">$85/hr</span> — flows, plugins, Power Pages, migrations, integrations.</p>
+  </section>
+
+  <section aria-label="How I work">
+    <div class="eyebrow">How I work</div>
+    <div class="how">
+      <div><h3>Scope in writing, always</h3><p>One page: deliverable, price, timeline — agreed before work starts. No meters running quietly.</p></div>
+      <div><h3>Days, not quarters</h3><p>Small engagements are the point. You get senior architecture judgment without a six-month SOW.</p></div>
+      <div><h3>Everything documented</h3><p>Every engagement ends with a written log of what was found, what changed, and what to watch.</p></div>
+    </div>
+  </section>
+
+  <section class="about" aria-label="About">
+    <div class="eyebrow">About</div>
+    <h2>The person you're emailing</h2>
+    <p>I'm a Dynamics 365 solution architect in Brooklyn. Career path: CRM specialist at a medical-device manufacturer, D365 developer at a New York benefit fund, now sole CE architect for a multi-entity transportation &amp; logistics group — the only set of hands on a platform serving a dozen operating companies.</p>
+    <p class="quiet">CCBA certified. Evening and weekend availability by design — this is deliberate, focused overflow capacity, not a side hustle squeezed between meetings.</p>
+  </section>
+
+  <footer>
+    <div class="eyebrow">Start</div>
+    <div class="big">Email the problem. I'll reply with a scope, a price, and a date.</div>
+    <div class="cta-row">
+      <a class="btn primary" href="mailto:marcosoe@me.com?subject=Dynamics%20help">marcosoe@me.com</a>
+    </div>
+    <div class="fine">Marco Soe · Dynamics 365 CE &amp; Power Platform · Brooklyn, NY · © 2026</div>
+  </footer>
+</div>
